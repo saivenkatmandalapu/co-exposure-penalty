@@ -1,0 +1,7 @@
+quantity,full,loco_min,loco_max,most_influential
+bw_joint,4.01805899447341,3.83207207061048,4.4531966269227,"Atlanta-Sandy Springs-Roswell, GA"
+White,2.41539338757894,2.32531390173647,2.57577211649885,"Portland-Vancouver-Hillsboro, OR-WA"
+Black,1.23738805014698,1.1777854609378,1.40944651261727,"New York-Newark-Jersey City, NY-NJ"
+Hispanic,1.17990874332257,1.13781754973548,1.26702182818007,"New York-Newark-Jersey City, NY-NJ"
+poc_beta_fe,0.381967312204479,0.370368178466478,0.393347233158672,"Los Angeles-Long Beach-Anaheim, CA"
+holc_or_fe,5.61527373509217,4.14677281965731,6.85477379757112,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD"

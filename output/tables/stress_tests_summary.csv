@@ -1,0 +1,20 @@
+test,quantity,observed,null_mean,null_lo,null_hi,expected_under_null,mean_estimate,true_value,bca_coverage,relative_bias
+ST1 PM2.5 permuted within CBSA,CER White,2.41539338757894,1.0009340196031,0.925999379459191,1.07630118601129,1,,,,
+ST1 PM2.5 permuted within CBSA,CER Black,1.23738805014698,1.00037667234224,0.907902347808306,1.08960980549736,1,,,,
+ST1 PM2.5 permuted within CBSA,CER Hispanic,1.17990874332257,1.0018482117193,0.931182340160103,1.07329169800201,1,,,,
+ST2 composition labels permuted within CBSA,B-W joint ratio,4.01805899447341,0.994026298467518,0.886604263499695,1.10566335833385,1,,,,
+ST3 simulation with known truth,CER Black,,,,,0.95,1.26621610330041,1.27400450844377,0.94,-0.00611332620233514
+ST3 simulation with known truth,CER Hispanic,,,,,0.95,1.20465615135068,1.20766861226703,0.928,-0.00249444333135246
+ST3 simulation with known truth,CER White,,,,,0.95,2.81143331813367,2.77721966845774,0.974,0.0123193890870462
+ST4 leave-group-out thresholds,CER White,2.41539338757894,2.14498071188525,,,,,,,
+ST4 leave-group-out thresholds,CER Black,1.23738805014698,1.18173913165976,,,,,,,
+ST4 leave-group-out thresholds,CER Hispanic,1.17990874332257,1.07567356758771,,,,,,,
+ST4 leave-group-out thresholds,B-W joint ratio (thresholds without Black tracts),4.01805899447341,4.37871955674741,,,,,,,
+ST4 leave-group-out thresholds,B-W joint ratio (thresholds without White tracts),4.01805899447341,3.40333156145864,,,,,,,
+ST5 leave-one-CBSA-out,bw_joint,4.01805899447341,,3.83207207061048,4.4531966269227,,,,,
+ST5 leave-one-CBSA-out,White,2.41539338757894,,2.32531390173647,2.57577211649885,,,,,
+ST5 leave-one-CBSA-out,Black,1.23738805014698,,1.1777854609378,1.40944651261727,,,,,
+ST5 leave-one-CBSA-out,Hispanic,1.17990874332257,,1.13781754973548,1.26702182818007,,,,,
+ST5 leave-one-CBSA-out,poc_beta_fe,0.381967312204479,,0.370368178466478,0.393347233158672,,,,,
+ST5 leave-one-CBSA-out,holc_or_fe,5.61527373509217,,4.14677281965731,6.85477379757112,,,,,
+ST6 placebo HOLC (permuted within CBSA x distance decile),HOLC D vs A OR (FE logit),5.61527373509217,2.16158349063692,1.670987571998,2.76846097037385,,,,,

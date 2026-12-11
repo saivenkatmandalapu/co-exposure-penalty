@@ -1,0 +1,16 @@
+data/*
+!data/raw/
+data/raw/*
+!data/raw/README.md
+output/cache/
+output/logs/
+output/numbers/
+output/figures/*.tif
+.venv/
+__pycache__/
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
